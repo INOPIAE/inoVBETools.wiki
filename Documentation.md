@@ -1,3 +1,4 @@
 The menue is integrated into the default VBE menue.
 
-[[../images/inoVBEToolsMenue.png|alt=noVBETools Menue]]
+
+![inoVBETools menue](https://github.com/INOPIAE/inoVBETools/wiki/images/inoVBEToolsMenue.png)
